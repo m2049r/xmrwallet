@@ -18,7 +18,6 @@
         att du bevarar ditt Mnemoniska Frö genom att skriva ner det och förvara det i <em>flera</em> säkra
         platser.</p>
     ]]></string>
-
     <string name="help_create_seed"><![CDATA[
         <h1>Skapa Plånbok - Frö</h1>
         <p>Om du redan har en Monero-adress och vill återställa dess transaktioner från blockkedjan!</p>
@@ -29,7 +28,6 @@
         \"Återställningshöjd\" fältet - om du lämnar fältet tomt kommer <em>hela</em> blockkedjan för
         transaktioner som tillhör din adress skannas. Det tar en väldigt lång tid.</p>
     ]]></string>
-
     <string name="help_create_keys"><![CDATA[
         <h1>Skapa Plånbok - Nycklar</h1>
         <p>Om du återställer en plånbok med dina nycklar!</p>
@@ -40,7 +38,6 @@
         \"Återställningshöjd\" fältet - om du lämnar fältet tomt kommer <em>hela</em> blockkedjan för
         transaktioner som tillhör din adress skannas. Det tar en väldigt lång tid.</p>
     ]]></string>
-
     <string name="help_create_view"><![CDATA[
         <h1>Skapa Plånbok - Visa</h1>
         <p>Om du bara vill hålla ett öga på inkommande transaktioner till en plånbok!</p>
@@ -51,7 +48,6 @@
         \"Återställningshöjd\" fältet - om du lämnar fältet tomt kommer <em>hela</em> blockkedjan för
         transaktioner som tillhör din adress skannas. Det tar en väldigt lång tid.</p>
     ]]></string>
-
     <string name="help_details"><![CDATA[
         <h1>Plånboksinformation</h1>
         <h2>Offentlig adress</h2>
@@ -70,7 +66,6 @@
         Din spenderingsnyckel ger vem som helst tillgång att spendera all Monero i din plånbok, så
         ge inte denna nyckeln till någon, förvara den säkert som ditt Mnemoniska Frö.
     ]]></string>
-
     <string name="help_list"><![CDATA[
         <h1>Plånbokslista</h1>
         <h2>Nod</h2>
@@ -106,7 +101,6 @@
         eller säker databorttagnings-app.
         </p>
     ]]></string>
-
     <string name="help_tx_details"><![CDATA[
         <h1>Transaktionsdetaljer</h1>
         <h2>Destination</h2>
@@ -124,7 +118,6 @@
         <h2>Block</h2>
         Det här är blocket som din transaktion blev inkluderad i.
     ]]></string>
-
     <string name="help_xmrto"><![CDATA[
         <h1>Skicka BTC</h1>
         <h2>Exolix</h2>
@@ -147,4 +140,151 @@
         <p>När nedräkningen når noll, behöver du skaffa ett nytt kostnadsförslag från Exolix genom att gå
         tillbaka till den tidigare skärmen och sedan gå till \"Bekräfta\"skärmen.</p>
     ]]></string>
+    <string name="help_uri"><![CDATA[
+        <h1>Använd en betalningslänk</h1>
+        <p>Du har startat Monerujo med en betalningslänk. Gör så här för att skicka pengar:</p>
+        <p>
+        1. Öppna plånboken du vill betala från<br>
+        2. Vänta tills plånboken har synkroniserats &amp; knappen "Ge" visas<br>
+        3. Tryck på knappen "Ge"
+        </p>
+        <p>Betalningsuppgifterna fylls i. Kontrollera dem och fortsätt som vid alla andra transaktioner.</p>
+    ]]></string>
+    <string name="help_tor_enable"><![CDATA[
+        <h1>Tor-nod</h1>
+        <p>Det här är en .onion-nod. För att använda den måste du aktivera Tor-läget genom att trycka på
+        ikonen <img src="ic_network_clearnet"/> nära överkanten av sidan med plånbokslistan.</p>
+    ]]></string>
+    <string name="help_send"><![CDATA[
+        <h1>Skicka</h1>
+        <h2>Mottagarens adress</h2>
+        <p>Det här är den offentliga adressen till plånboken du skickar till. Du kan klistra in den från
+        urklipp, skanna en QR-kod eller ange den manuellt. Kontrollera den noga så att du inte skickar
+        mynt till fel adress. En genomförd överföring går inte att återkalla.</p>
+        <p>Förutom en XMR-adress kan du också använda
+        <ul>
+            <li>ett <a href="https://openalias.org/">OpenAlias</a> för XMR eller BTC</li>
+            <li>en annan kryptoadress</li>
+        </ul>
+        </p>
+        <h2>Växla XMR</h2>
+        <p>Växling till en annan kryptovaluta hanteras av en extern växlingstjänst. Monerujo driver inte
+        och är inte knutet till dessa tjänster och kan därför inte hjälpa dig med dem, men ger dig uppgifterna du behöver för att kontakta deras support.</p>
+        <p>Lägg bara till en passande adress eller välj önskat mynt genom att trycka på dess ikon.</p> ]]></string>
+    <string name="help_node"><![CDATA[
+        <h1>Noder</h1>
+        <h2>Kortfattat</h2>
+        <p>Dra nedåt för att uppdatera nodlistan &amp; bokmärk 3&#8211;5
+        noder så att Monerujo kan välja den bästa åt dig!</p>
+        <h2>Vad är en nod?</h2>
+        <p>Monerujo använder en fjärrnod (ibland även kallad demon) för att kommunicera med
+        Monero-nätverket utan att själv behöva hämta och
+        lagra en kopia av hela blockkedjan.<p>
+        <h2>Nodlistan</h2>
+        <p>Om listan är tom kan du lägga till nya noder manuellt eller låta Monerujo
+        söka igenom nätverket åt dig. Du kan också göra båda. Läs vidare&#8230;</p>
+        <p>Nodlistan visar alla för närvarande kända noder. Under varje nodnamn visas också
+        tidsstämpeln för det senaste block som noden känner till. Bredvid varje nod visas en
+        ikon för dess svarsbeteende (vilket anger vilken anslutning du kan förvänta dig).</p>
+        <p>Du kan bokmärka valfri nod i listan för senare bruk.
+        Noder som inte bokmärks glöms bort.<p>
+        <p>Monerujo väljer den bästa bokmärkta noden varje gång du använder appen.
+        Det görs genom att kontrollera blockhöjden (hur aktuell noden är) och
+        svarsbeteendet (hur snabbt noden svarar på begäranden).</p>
+        <p>Listan sorteras efter dessa egenskaper. Den översta noden är den som Monerujo
+        skulle välja just nu. Längst ned visas mycket långsamma eller otillgängliga noder.</p>
+        <h2>Lägg till en nod</h2>
+        <p>När du trycker på knappen &quot;Lägg till nod&quot; längst ned får du ange nodens
+        uppgifter i nästa dialogruta.
+        &quot;Adress&quot; är nodens värdnamn eller IP-adress
+        och är den enda obligatoriska uppgiften.
+        Ange &quot;Port&quot; om noden använder en annan
+        port än standardporten (t.ex. 18089).
+        Du kan också ge noden ett namn så att den blir lättare att känna igen senare.
+        Vissa noder kräver inloggningsuppgifter. Ange användarnamnet &amp;
+        lösenordet i respektive fält. Nu kan du välja
+        &quot;Testa&quot; för att testa inställningarna.
+        &quot;Testresultat&quot; visar blockhöjden, svarstiden
+        och den faktiska IP-adressen som används.
+        Resultatet kan också bli ett fel, vanligtvis för att värdnamnet inte går att nå inom
+        rimlig tid eller för att inloggningsuppgifterna är felaktiga.
+        Eller så pekar kombinationen av värdnamn och port inte på en riktig Monero-nod!
+        När testet lyckats (utan fel) kan du trycka på &quot;OK&quot; för att spara &amp;
+        bokmärka noden.</p>
+        <h2>Sök efter noder</h2>
+        <p>Du kan också söka efter noder i nätverket. Monerujo börjar söka efter fjärrnoder
+        på port 18089. Först frågar appen dina bokmärkta noder efter andra noder i Moneros
+        P2P-nätverk och fortsätter sedan att fråga dem efter deras noder, och så vidare.
+        Om du inte har några bokmärkta noder (eller om de inte berättar om sina noder)
+        går Monerujo direkt till de startnoder som är inbyggda i Monero. Sökningen slutar
+        när totalt 10 fjärrnoder har hittats.</p>
+    ]]></string>
+    <string name="help_getorbot">Hämta Orbot!</string>
+    <string name="help_ok">Uppfattat!</string>
+    <string name="help_create_ledger"><![CDATA[
+        <h1>Skapa plånbok - Ledger</h1>
+        <p>Du vill återställa din plånbok från din Ledger Nano S-enhet.</p>
+        <p>Dina hemliga nycklar lämnar aldrig Ledger-enheten, så den måste vara ansluten varje
+        gång du vill komma åt plånboken.</p>
+        <p>Ange ett unikt namn på plånboken och ett lösenord. Lösenordet skyddar plånboksdata på Android-
+        enheten. Använd ett starkt lösenord, gärna en lösenfras.</p>
+        <p>Ange blocknumret för den första transaktionen som använde den här adressen i
+        fältet "Återställningshöjd". Du kan också ange ett datum i formatet YYYY-MM-DD. Om du är osäker,
+        ange ett ungefärligt datum eller en blockhöjd <em>före</em> första gången du använde adressen.</p>
+    ]]></string>
+    <string name="help_tor"><![CDATA[
+        <h1>Tor</h1>
+        <p>Tor, en förkortning av The Onion Router, är fri programvara med öppen källkod för
+        anonym kommunikation.</p>
+        <p>När du aktiverar Tor går anslutningen genom flera reläer och din IP-adress döljs
+        för noden. Det ger bättre integritet men är också <b>långsammare</b>.</p>
+        <p>För att använda Tor med Monerujo behöver du ha Orbot installerat på telefonen. När
+        Orbot är installerat aktiverar du det genom att trycka på nätverksikonen på sidan med
+        plånbokslistan.</p>
+        <p>Om du har problem med Tor-anslutningen kan du försöka hämta en ny identitet i
+        Orbot-appen (ikonen längst upp till höger).</p>
+    ]]></string>
+    <string name="help_wallet"><![CDATA[
+        <h1>Plånboken</h1>
+        <h2>Gatuläge</h2>
+        <p>Gatuläget kan aktiveras och inaktiveras i menyn eller via ikonen med Gunthers huvud. I det här
+        läget visas ditt saldo inte på någon skärm, så att du tryggt kan använda plånboken på gatan,
+        på en pub eller på någon annan offentlig plats. Tidigare transaktioner döljs också. Nya
+        transaktioner visas så att du ser att du har skickat eller tagit emot Moneroj!</p>
+        <h2>Genomsökning</h2>
+        Eftersom Monero värnar om integriteten måste vi varje gång du öppnar en Monerujo-plånbok
+        söka igenom blockkedjan efter nya Moneroj som skickats till din plånbok. Bara information
+        som tillhör din plånbok lagras på telefonen. Ibland tar det en stund om du inte har
+        synkroniserat på länge.
+        <h2>Saldot</h2>
+        <p><b>Hjälp! Saldot i min plånbok har försvunnit eller är obekräftat!</b><br/>
+        Ingen panik! När du skickar pengar från plånboken visas en del av saldot tillfälligt
+        som obekräftat.
+        Det beror på hur Monero överförs i blockkedjan och hur växel fungerar.
+        Läs mer om växel på https://getmonero.org/resources/moneropedia/change.html
+        <h2>Transaktionslista</h2>
+        <p>En lista över plånbokens transaktioner. I visningsplånböcker visas bara inkommande transaktioner.</p>
+    ]]></string>
+    <string name="help_sidekick"><![CDATA[
+        <h2>Använd din Sidekick-plånbok</h2>
+        Kontrollera att båda telefonerna är anslutna via Bluetooth och att båda apparna är öppna.
+
+        <h3>På Sidekick:</h3>
+        Öppna den plånbok du vill använda.
+
+        <h3>På Monerujo:</h3>
+        Anslut till Sidekick.
+
+        Öppna plånboken som motsvarar den du har öppnat på Sidekick-telefonen.
+
+        Använd den som du brukar använda en plånbok. Låt den genomsöka blockkedjan för att se inkommande transaktioner, dela adresser eller skicka moneros. Om appen behöver göra något som berör dina nycklar ber den Sidekick om tillstånd.
+
+        <h3>På Sidekick:</h3>
+        Om Monerujo har bett om tillstånd ska en dialogruta visa transaktionsuppgifterna, som belopp och avgifter. Du ser också två alternativ, ACCEPTERA och NEKA. Välj med omsorg.
+
+        <h3>På Monerujo:</h3>
+        Transaktionen bör vara signerad och redo att skickas. Tryck för att skicka den.
+         <br/>
+    ]]></string>
+    <string name="help_nok">Nä …</string>
 </resources>
